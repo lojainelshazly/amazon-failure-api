@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# raw data stays on your laptop (big, not needed by the API)
+data/
+# NOTE: model.joblib is NOT ignored on purpose, the API needs it at startup

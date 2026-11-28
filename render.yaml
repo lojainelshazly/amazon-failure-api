@@ -1,0 +1,8 @@
+# Optional: Render "Blueprint". You can also type these two commands in the dashboard.
+services:
+  - type: web
+    name: amazon-order-failure-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
